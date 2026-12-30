@@ -20,14 +20,14 @@
 
 ## Cấu trúc repository
 
-- `app/`: mã nguồn ứng dụng gồm cấu hình, controllers, models, core và views.
-- `public/`: front controller, CSS, JavaScript và thư viện giao diện tĩnh.
-- `database/`: SQL tạo cơ sở dữ liệu và các tập lệnh nâng cấp.
-- `setup/`: hướng dẫn cài đặt và chạy thử.
-- `progress-report/`: nơi lưu báo cáo tiến độ hằng tuần.
-- `thesis/`: nơi lưu tài liệu đồ án theo các định dạng được Khoa yêu cầu.
+- `app/`: mã nguồn ứng dụng (cấu hình, bộ điều khiển, mô hình, thành phần lõi và giao diện).
+- `public/`: điểm vào web và tài nguyên tĩnh CSS, JavaScript, thư viện giao diện.
+- `database/`: tập lệnh SQL tạo cơ sở dữ liệu và nâng cấp phiên bản.
+- `setup/`: hướng dẫn cài đặt, cấu hình và chạy thử.
+- `progress-report/`: báo cáo tiến độ thực tế, cập nhật định kỳ; xem [báo cáo](progress-report/2026-12-30.md).
+- `thesis/`: tài liệu đồ án; gồm `doc/`, `pdf/`, `html/`, `abs/` và `refs/` theo quy định.
 
-Cấu trúc hiện tại giữ nguyên cách tổ chức mã nguồn của ứng dụng (`app/`, `public/`, `database/`); không đổi tên hoặc di chuyển thành `src/` vì front controller và cấu hình đang tham chiếu trực tiếp các đường dẫn này.
+Các thư mục `app/`, `public/` và `database/` là cách tổ chức mã nguồn phù hợp với ứng dụng hiện tại; nội quy cho phép tổ chức thư mục nguồn hợp lý, không bắt buộc phải đổi tên thành `src/` (tài liệu ghi `scr`). Không đổi tên các thư mục này vì chương trình đang tham chiếu trực tiếp đến chúng.
 
 ## Cài đặt nhanh
 
@@ -42,13 +42,13 @@ Xem hướng dẫn chi tiết tại [`setup/README.md`](setup/README.md). Tóm t
 
 ## Báo cáo và tài liệu đồ án
 
-- Báo cáo tiến độ thực tế cần được bổ sung định kỳ trong `progress-report/`; không đưa báo cáo mẫu hoặc thông tin chưa xác minh vào repository.
-- Lưu báo cáo đồ án trong `thesis/` theo các thư mục `doc/`, `pdf/`, `html/`, `abs/` và `refs/` khi có tài liệu tương ứng.
+- Báo cáo tiến độ phải được cập nhật định kỳ trong `progress-report/` và commit cùng nội dung công việc đã thực hiện.
+- Lưu báo cáo và tài liệu thật trong `thesis/` theo đúng định dạng thư mục; xem [hướng dẫn tổ chức và trình bày](thesis/README.md).
 - Cập nhật README khi thay đổi cách cài đặt, chức năng hoặc cấu trúc dự án.
 
 ## Tác giả và liên hệ
 
 - Sinh viên: Trần Minh Quang
 - Email: mjnhquang357@gmail.com
-- Điện thoại: bổ sung số liên hệ trước khi nộp repository cho Khoa.
+- Điện thoại: 0344 922 256
 - Repository: https://github.com/minhquang234/cn-da23ttd-tranminhquang-httkvlparttime-minhquang

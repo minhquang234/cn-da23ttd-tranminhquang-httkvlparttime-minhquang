@@ -15,7 +15,7 @@
 
 ## Chạy bằng PHP development server (tùy chọn)
 
-Từ thư mục gốc dự án, chạy PHP built-in server với document root là `public`, sau đó mở địa chỉ localhost mà PHP hiển thị. Server này chỉ phù hợp phát triển cục bộ, không dùng triển khai production.
+Từ thư mục gốc dự án, chạy `php -S 127.0.0.1:8000 -t public`, sau đó mở `http://127.0.0.1:8000`. Cách này chỉ phù hợp phát triển cục bộ, không dùng triển khai production.
 
 ## Lưu ý dữ liệu
 
